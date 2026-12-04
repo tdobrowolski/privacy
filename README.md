@@ -27,5 +27,5 @@ Then open <http://127.0.0.1:8000/privacy/myvoice/>.
 
 ## License
 
-Text and pages © Tobiasz Dobrowolski. Poppins is used under the SIL Open Font License
+Text and pages © Infinity. Poppins is used under the SIL Open Font License
 (`assets/fonts/OFL.txt`).
