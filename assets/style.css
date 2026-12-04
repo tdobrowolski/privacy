@@ -1,0 +1,86 @@
+@font-face {
+  font-family: "Poppins";
+  src: url("fonts/poppins-regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("fonts/poppins-semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #050506;
+  --card: #151619;
+  --title: #e3e5ed;
+  --text: #acb2b9;
+  --link: #6ea8fe;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 400 1.125rem/1.65 "Poppins", system-ui, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+main {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 4rem;
+}
+
+.app-icon {
+  display: block;
+  width: min(12.5rem, 50vw);
+  height: auto;
+  margin: 0 auto 2.5rem;
+  border-radius: 22%;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 1.25rem;
+  padding: clamp(1.5rem, 5vw, 3rem);
+}
+
+.card + .card {
+  margin-top: 1.25rem;
+}
+
+h1 {
+  margin: 0;
+  color: var(--title);
+  font-size: clamp(1.5rem, 4vw, 1.875rem);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+p,
+ul {
+  margin: 1rem 0 0;
+}
+
+.meta {
+  margin-top: 0.5rem;
+  font-size: 0.9375rem;
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.15em;
+  overflow-wrap: anywhere;
+}
+
+ul {
+  padding-left: 1.25rem;
+}
